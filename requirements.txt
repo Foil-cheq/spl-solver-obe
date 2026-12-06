@@ -1,0 +1,7 @@
+# Dependensi aplikasi Matriks & SPL Solver (OBE)
+# Catatan: modul `fractions` (pecahan eksak) adalah bawaan Python, tidak perlu dipasang.
+streamlit>=1.30.0
+
+# Opsional: hanya jika ingin menjalankan test_solver.py dengan pytest
+# (test_solver.py juga dapat dijalankan langsung dengan: python test_solver.py)
+# pytest>=7.0
